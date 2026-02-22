@@ -23,3 +23,31 @@ sdv_client/pnpm-debug.log*
 sdv_client/.vscode/*
 !sdv_client/.vscode/extensions.json
 sdv_client/.idea/
+
+
+# ======================
+# Spring Boot (y_server)
+# ======================
+
+y_server/target/
+y_server/.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+y_server/*.log
+
+# OS files
+y_server/.DS_Store
+
+# IDE files
+y_server/.idea/
+y_server/*.iml
+y_server/.classpath
+y_server/.project
+y_server/.settings/
+y_server/.factorypath
+y_server/.springBeans
+y_server/.sts4-cache
+y_server/.apt_generated
+
+# VS Code
+y_server/.vscode/
