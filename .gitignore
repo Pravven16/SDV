@@ -1,0 +1,25 @@
+# ========================
+# FRONTEND (React + Vite)
+# ========================
+
+# dependencies
+sdv_client/node_modules/
+
+# build output
+sdv_client/dist/
+sdv_client/dist-ssr/
+
+# local env files
+sdv_client/.env
+sdv_client/.env.local
+
+# logs
+sdv_client/npm-debug.log*
+sdv_client/yarn-debug.log*
+sdv_client/yarn-error.log*
+sdv_client/pnpm-debug.log*
+
+# editor files
+sdv_client/.vscode/*
+!sdv_client/.vscode/extensions.json
+sdv_client/.idea/
